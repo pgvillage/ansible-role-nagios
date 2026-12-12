@@ -3,8 +3,8 @@ Nagios
 
 Nagios is a tool to monitor endpoints, such as PostgreSQL systems.
 This role installs postgres-nrpe and additionally adds configuration to configure endpoint monitoring.
-And it can enable endpoint monitoring on a cental Nagios monitoring system.
-This role is part of PgVillage, which is an opinated PostgreSQL deployment for Virtual Machines.
+And it can enable endpoint monitoring on a central Nagios monitoring system.
+This role is part of PgVillage, which is an opinionated PostgreSQL deployment for Virtual Machines.
 
 Requirements
 ------------
